@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Damon Lam Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #0f172a, #020617);
+      color: #e2e8f0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      animation: fadeIn 1s ease-in;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(0,0,0,0.7);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px;
+      background: rgba(30,41,59,0.8);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      animation: fadeUp 0.8s ease;
+    }
+
+    h2 {
+      border-bottom: 2px solid #38bdf8;
+      padding-bottom: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(56,189,248,0.3);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      margin-top: 10px;
+      background: #38bdf8;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: black;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Damon Lam</h1>
+  <p>Full-Stack Developer | Problem Solver | Tech Enthusiast</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#capstone">Capstone</a>
+  <a href="#career">Career</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a responsible, creative, and hardworking person with a positive attitude, great cooperative skills, and thinking out of the box. When there is a task I like or enjoy I am self-motivated enough to do the task independently or with a group. I’m seeking a Cooperative
+Education placement in the field of information technology. Seeking to create a positive work environment and earn funds and
+experience for future investments. I am also a passionate software developer specializing in building modern web and mobile applications. I have experience working with ASP.NET, Java, PHP, Flutter, and databases like MySQL and MongoDB.</p>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+
+  <h3>Technical Skills</h3>
+  <ul>
+    <li>Languages: Java, C#, PHP, JavaScript, Dart</li>
+    <li>Frameworks: ASP.NET Core, Flutter</li>
+    <li>Databases: MySQL, MongoDB</li>
+    <li>Tools: Git, Visual Studio, VS Code</li>
+  </ul>
+
+  <h3>Education</h3>
+  <p>Diploma in Computer Programming<br>
+  George Brown College<br>
+  Expected Graduation: 2026</p>
+
+  <h3>Key Projects</h3>
+  <ul>
+    <li>Smart Inventory Management System (ASP.NET MVC)</li>
+    <li>Voting Web Application (PHP & MySQL)</li>
+    <li>Gomoku Game with AI (Java)</li>
+  </ul>
+
+  <h3>Career Objective</h3>
+  <p>Motivated software developer seeking to apply programming and problem-solving skills in a professional environment.</p>
+
+  <br>
+  <a class="btn" href="resume.pdf" download>Download Full Resume</a>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Inventory System</h3>
+      <p>ASP.NET MVC system with authentication and database integration.</p>
+    </div>
+
+    <div class="card">
+      <h3>Voting App</h3>
+      <p>PHP/MySQL app with login and voting features.</p>
+    </div>
+
+    <div class="card">
+      <h3>Gomoku Game</h3>
+      <p>Java game with AI logic and win detection.</p>
+    </div>
+
+    <div class="card">
+      <h3>Hero Game</h3>
+      <p>Python OOP text-based adventure game.</p>
+    </div>
+
+    <div class="card">
+      <h3>Flutter App</h3>
+      <p>Mobile UI application with navigation system.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="capstone">
+  <h2>Capstone Project</h2>
+  <p><strong>Summary:</strong> Inventory management web app.</p>
+  <p><strong>Vision:</strong> Improve efficiency and reduce manual tracking errors.</p>
+  <p><strong>Requirements:</strong> Authentication, CRUD, reporting.</p>
+  <p><strong>Tech:</strong> ASP.NET Core, SQL Server.</p>
+</section>
+
+<section id="career">
+  <h2>Career Goal</h2>
+  <p>My goal is to become a professional software developer creating scalable applications and solving real-world problems through technology as well as learn new things to improve my skills, and also earn enough money to li.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: damonlam74@email.com</p>
+  <a class="btn" href="https://github.com/DayLa74">GitHub</a>
+</section>
+
+<footer>
+  <p>© 2026 Damon Lam</p>
+</footer>
+
+</body>
+</html>
+
